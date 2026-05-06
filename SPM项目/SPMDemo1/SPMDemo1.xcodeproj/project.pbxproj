@@ -1,0 +1,447 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		1668C6962FAB3BD70023D1B1 /* JPRouterKit in Frameworks */ = {isa = PBXBuildFile; productRef = 1668C59A2FAB36950023D1B1 /* JPRouterKit */; };
+		1668C6B02FAB3EE10023D1B1 /* JP_MicKit in Frameworks */ = {isa = PBXBuildFile; productRef = 1668C6AF2FAB3EE10023D1B1 /* JP_MicKit */; };
+		1668C6B32FAB3F690023D1B1 /* JP_ChatKit in Frameworks */ = {isa = PBXBuildFile; productRef = 1668C6B22FAB3F690023D1B1 /* JP_ChatKit */; };
+		1668C6B62FAB3F7A0023D1B1 /* JP_JoinRoomKit in Frameworks */ = {isa = PBXBuildFile; productRef = 1668C6B52FAB3F7A0023D1B1 /* JP_JoinRoomKit */; };
+		1668C6B92FAB3FDA0023D1B1 /* JP_User in Frameworks */ = {isa = PBXBuildFile; productRef = 1668C6B82FAB3FDA0023D1B1 /* JP_User */; };
+		1668C6BC2FAB401F0023D1B1 /* JP_CarKit in Frameworks */ = {isa = PBXBuildFile; productRef = 1668C6BB2FAB401F0023D1B1 /* JP_CarKit */; };
+		1668C6BE2FAB451F0023D1B1 /* JP_JoinRoomKit in Frameworks */ = {isa = PBXBuildFile; productRef = 1668C6BD2FAB451F0023D1B1 /* JP_JoinRoomKit */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		1668C54F2FAB2CD10023D1B1 /* SPMDemo1.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SPMDemo1.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		1668C5772FAB2CD30023D1B1 /* Exceptions for "SPMDemo1" folder in "SPMDemo1" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 1668C54E2FAB2CD10023D1B1 /* SPMDemo1 */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		1668C5512FAB2CD10023D1B1 /* SPMDemo1 */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				1668C5772FAB2CD30023D1B1 /* Exceptions for "SPMDemo1" folder in "SPMDemo1" target */,
+			);
+			path = SPMDemo1;
+			sourceTree = "<group>";
+		};
+		1668C5682FAB2CD30023D1B1 /* SPMDemo1Tests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = SPMDemo1Tests;
+			sourceTree = "<group>";
+		};
+		1668C5722FAB2CD30023D1B1 /* SPMDemo1UITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = SPMDemo1UITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		1668C54C2FAB2CD10023D1B1 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1668C6B62FAB3F7A0023D1B1 /* JP_JoinRoomKit in Frameworks */,
+				1668C6962FAB3BD70023D1B1 /* JPRouterKit in Frameworks */,
+				1668C6BC2FAB401F0023D1B1 /* JP_CarKit in Frameworks */,
+				1668C6B32FAB3F690023D1B1 /* JP_ChatKit in Frameworks */,
+				1668C6B92FAB3FDA0023D1B1 /* JP_User in Frameworks */,
+				1668C6B02FAB3EE10023D1B1 /* JP_MicKit in Frameworks */,
+				1668C6BE2FAB451F0023D1B1 /* JP_JoinRoomKit in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		1668C5462FAB2CD10023D1B1 = {
+			isa = PBXGroup;
+			children = (
+				1668C5512FAB2CD10023D1B1 /* SPMDemo1 */,
+				1668C5682FAB2CD30023D1B1 /* SPMDemo1Tests */,
+				1668C5722FAB2CD30023D1B1 /* SPMDemo1UITests */,
+				1668C5502FAB2CD10023D1B1 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		1668C5502FAB2CD10023D1B1 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				1668C54F2FAB2CD10023D1B1 /* SPMDemo1.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		1668C54E2FAB2CD10023D1B1 /* SPMDemo1 */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1668C5782FAB2CD30023D1B1 /* Build configuration list for PBXNativeTarget "SPMDemo1" */;
+			buildPhases = (
+				1668C54B2FAB2CD10023D1B1 /* Sources */,
+				1668C54C2FAB2CD10023D1B1 /* Frameworks */,
+				1668C54D2FAB2CD10023D1B1 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				1668C5512FAB2CD10023D1B1 /* SPMDemo1 */,
+			);
+			name = SPMDemo1;
+			packageProductDependencies = (
+				1668C59A2FAB36950023D1B1 /* JPRouterKit */,
+				1668C6AF2FAB3EE10023D1B1 /* JP_MicKit */,
+				1668C6B22FAB3F690023D1B1 /* JP_ChatKit */,
+				1668C6B52FAB3F7A0023D1B1 /* JP_JoinRoomKit */,
+				1668C6B82FAB3FDA0023D1B1 /* JP_User */,
+				1668C6BB2FAB401F0023D1B1 /* JP_CarKit */,
+				1668C6BD2FAB451F0023D1B1 /* JP_JoinRoomKit */,
+			);
+			productName = SPMDemo1;
+			productReference = 1668C54F2FAB2CD10023D1B1 /* SPMDemo1.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		1668C5472FAB2CD10023D1B1 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1630;
+				LastUpgradeCheck = 1630;
+				TargetAttributes = {
+					1668C54E2FAB2CD10023D1B1 = {
+						CreatedOnToolsVersion = 16.3;
+					};
+				};
+			};
+			buildConfigurationList = 1668C54A2FAB2CD10023D1B1 /* Build configuration list for PBXProject "SPMDemo1" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 1668C5462FAB2CD10023D1B1;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				1668C5992FAB36950023D1B1 /* XCLocalSwiftPackageReference "JPRouter" */,
+				1668C6AE2FAB3EE10023D1B1 /* XCLocalSwiftPackageReference "../JP_MicKit" */,
+				1668C6B12FAB3F690023D1B1 /* XCLocalSwiftPackageReference "../JP_ChatKit" */,
+				1668C6B42FAB3F7A0023D1B1 /* XCLocalSwiftPackageReference "../JP_JoinRoomKit" */,
+				1668C6B72FAB3FDA0023D1B1 /* XCLocalSwiftPackageReference "../JP_User" */,
+				1668C6BA2FAB401F0023D1B1 /* XCLocalSwiftPackageReference "../JP_CarKit" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 1668C5502FAB2CD10023D1B1 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				1668C54E2FAB2CD10023D1B1 /* SPMDemo1 */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		1668C54D2FAB2CD10023D1B1 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		1668C54B2FAB2CD10023D1B1 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		1668C5792FAB2CD30023D1B1 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = N92TEW36P2;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = SPMDemo1/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.6;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = ljp.2026.66.SPMDemo1;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		1668C57A2FAB2CD30023D1B1 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = N92TEW36P2;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = SPMDemo1/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.6;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = ljp.2026.66.SPMDemo1;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		1668C57B2FAB2CD30023D1B1 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = N92TEW36P2;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.4;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		1668C57C2FAB2CD30023D1B1 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = N92TEW36P2;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.4;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		1668C54A2FAB2CD10023D1B1 /* Build configuration list for PBXProject "SPMDemo1" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1668C57B2FAB2CD30023D1B1 /* Debug */,
+				1668C57C2FAB2CD30023D1B1 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		1668C5782FAB2CD30023D1B1 /* Build configuration list for PBXNativeTarget "SPMDemo1" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1668C5792FAB2CD30023D1B1 /* Debug */,
+				1668C57A2FAB2CD30023D1B1 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		1668C5992FAB36950023D1B1 /* XCLocalSwiftPackageReference "JPRouter" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = JPRouter;
+		};
+		1668C6AE2FAB3EE10023D1B1 /* XCLocalSwiftPackageReference "../JP_MicKit" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = ../JP_MicKit;
+		};
+		1668C6B12FAB3F690023D1B1 /* XCLocalSwiftPackageReference "../JP_ChatKit" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = ../JP_ChatKit;
+		};
+		1668C6B42FAB3F7A0023D1B1 /* XCLocalSwiftPackageReference "../JP_JoinRoomKit" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = ../JP_JoinRoomKit;
+		};
+		1668C6B72FAB3FDA0023D1B1 /* XCLocalSwiftPackageReference "../JP_User" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = ../JP_User;
+		};
+		1668C6BA2FAB401F0023D1B1 /* XCLocalSwiftPackageReference "../JP_CarKit" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = ../JP_CarKit;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		1668C59A2FAB36950023D1B1 /* JPRouterKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 1668C5992FAB36950023D1B1 /* XCLocalSwiftPackageReference "JPRouter" */;
+			productName = JPRouterKit;
+		};
+		1668C6AF2FAB3EE10023D1B1 /* JP_MicKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = JP_MicKit;
+		};
+		1668C6B22FAB3F690023D1B1 /* JP_ChatKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = JP_ChatKit;
+		};
+		1668C6B52FAB3F7A0023D1B1 /* JP_JoinRoomKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = JP_JoinRoomKit;
+		};
+		1668C6B82FAB3FDA0023D1B1 /* JP_User */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = JP_User;
+		};
+		1668C6BB2FAB401F0023D1B1 /* JP_CarKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = JP_CarKit;
+		};
+		1668C6BD2FAB451F0023D1B1 /* JP_JoinRoomKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = JP_JoinRoomKit;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 1668C5472FAB2CD10023D1B1 /* Project object */;
+}

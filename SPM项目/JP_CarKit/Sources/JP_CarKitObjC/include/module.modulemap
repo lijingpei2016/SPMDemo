@@ -1,0 +1,4 @@
+module JP_CarKitObjC {
+    umbrella header "JP_CarKitObjC.h"
+    export *
+}

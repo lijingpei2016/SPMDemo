@@ -1,0 +1,4 @@
+module JP_JoinRoomKitObjC {
+    umbrella header "JP_JoinRoomKitObjC.h"
+    export *
+}
